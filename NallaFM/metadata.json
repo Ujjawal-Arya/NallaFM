@@ -1,0 +1,6 @@
+{
+  "name": "Nalla FM - Kaam Nahi, Gaane Hain",
+  "description": "Nalla FM — late-night music, nostalgia and vibes. Kaam nahi, gaane hain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
